@@ -1,0 +1,4 @@
+MIT License (code: index.html / style.css / app.js / sw.js)
+Copyright (c) 2026 日南学園高等学校
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software, to deal in it without restriction, subject to the inclusion of this notice. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+単語・例文・訳（data.js）は本アプリ用に作成したものです。
